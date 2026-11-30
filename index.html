@@ -1,0 +1,3492 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>МАКСИМУМ — Подготовка к ОГЭ и ЕГЭ по математике</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <!--
+    ПАМЯТКА ПО ФОТОГРАФИЯМ:
+    Положите фотографии в одну папку с этим файлом index.html:
+      • q.jpg — главное фото в первом экране и 2-е фото в галерее
+      • i.jpg — портрет в блоке «О преподавателе»
+      • r.jpg — 1-е фото в галерее
+      • w.jpg — 3-е фото в галерее
+      • photo1.jpg .. photo15.jpg — дополнительные фото (добавляются в галерею автоматически)
+      • review1.jpg .. review10.jpg (или otzyv1.jpg .. otzyv10.jpg) — реальные скриншоты отзывов
+    Поддерживаются расширения: .jpg, .JPG, .jpeg, .png, .PNG, .webp
+  -->
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-soft: #f8fafc;
+      --bg-dark: #141417;
+      --bg-card-dark: #1c1c21;
+      --border-light: #e5e7eb;
+      --border-dark: rgba(255, 255, 255, 0.1);
+      --text-main: #111318;
+      --text-body: #525866;
+      --text-muted: #7c8496;
+      --purple: #6366f1;
+      --purple-dark: #4f46e5;
+      --purple-light: #818cf8;
+      --purple-soft: #eef2ff;
+      --tg: #29a9eb;
+      --tg-dark: #1b95d6;
+      --gold: #f59e0b;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-display: 'Unbounded', 'Inter', sans-serif;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 36px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 56px rgba(15, 23, 42, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-main);
+      background: var(--bg-white);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    section {
+      scroll-margin-top: 84px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--purple);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--purple);
+      flex-shrink: 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3.2vw, 38px);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 15.5px;
+      color: var(--text-body);
+      line-height: 1.6;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-tg {
+      background: linear-gradient(135deg, #2cb0f2 0%, #1d98db 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 24px -6px rgba(41, 169, 235, 0.55);
+    }
+
+    .btn-tg:hover {
+      background: linear-gradient(135deg, #23a4e6 0%, #1789c7 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -6px rgba(41, 169, 235, 0.65);
+    }
+
+    .btn-purple {
+      background: linear-gradient(135deg, #6b6ff7 0%, #5850ec 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 24px -6px rgba(99, 102, 241, 0.5);
+    }
+
+    .btn-purple:hover {
+      background: linear-gradient(135deg, #5d61f0 0%, #4b43df 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -6px rgba(99, 102, 241, 0.6);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1.5px solid var(--border-light);
+    }
+
+    .btn-outline:hover {
+      border-color: #cbd5e1;
+      background: #f8fafc;
+      transform: translateY(-1px);
+    }
+
+    /* ==================== HEADER ==================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid #eef0f4;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 74px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #6d63ff 0%, #5850ec 100%);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 14px rgba(99, 102, 241, 0.35);
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--text-main);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      min-width: 0;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-body);
+      padding: 6px 0;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--purple);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--purple);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .header-tg-btn {
+      padding: 10px 16px;
+      font-size: 13px;
+      border-radius: 11px;
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border-light);
+      align-items: center;
+      justify-content: center;
+      color: var(--text-main);
+      background: #ffffff;
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid #eef0f4;
+      background: #ffffff;
+      padding: 14px 24px 20px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu-links a {
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .mobile-menu-links a:hover,
+    .mobile-menu-links a.active {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    /* ==================== PHOTO FRAME & FALLBACK ==================== */
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: linear-gradient(135deg, #eef2ff 0%, #f1f5f9 100%);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .photo-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: #475569;
+      background: radial-gradient(circle at top right, #e0e7ff 0%, #f1f5f9 65%);
+    }
+
+    .photo-placeholder-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #ffffff;
+      color: var(--purple);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 12px;
+    }
+
+    .photo-placeholder-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .photo-placeholder-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      max-width: 220px;
+    }
+
+    /* ==================== HERO ==================== */
+    .hero-section {
+      padding: 58px 0 84px;
+      background: radial-gradient(circle at 80% 15%, rgba(99, 102, 241, 0.06) 0%, rgba(255, 255, 255, 0) 48%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: center;
+      gap: 54px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 4.1vw, 48px);
+      font-weight: 900;
+      line-height: 1.09;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      margin-bottom: 22px;
+    }
+
+    .hero-text {
+      font-size: 16px;
+      color: var(--text-body);
+      line-height: 1.65;
+      max-width: 540px;
+      margin-bottom: 30px;
+    }
+
+    .hero-text strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 38px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 26px;
+      border-top: 1px solid #eef0f4;
+    }
+
+    .metric-val {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 2.2vw, 25px);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--purple);
+      margin-bottom: 6px;
+    }
+
+    .metric-val.dark {
+      color: var(--text-main);
+    }
+
+    .metric-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Single Hero Portrait Card */
+    .hero-visual {
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+      margin-left: auto;
+    }
+
+    .hero-photo-card {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid #eef0f4;
+    }
+
+    .hero-photo-card img {
+      object-position: center 15%;
+    }
+
+    .hero-zoom-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 2;
+      background: var(--purple);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38);
+    }
+
+    .hero-zoom-float {
+      position: absolute;
+      left: -18px;
+      bottom: 22px;
+      z-index: 3;
+      background: #ffffff;
+      border: 1px solid #eef0f4;
+      border-radius: 16px;
+      padding: 14px 18px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 280px;
+    }
+
+    .zoom-icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: #eaf4ff;
+      color: #2563eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .zoom-float-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .zoom-float-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ==================== METHODOLOGY (DARK) ==================== */
+    .method-section {
+      background: var(--bg-dark);
+      color: #ffffff;
+      padding: 92px 0;
+    }
+
+    .method-head {
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .method-section .eyebrow {
+      color: var(--purple-light);
+    }
+
+    .method-section .section-title {
+      color: #ffffff;
+      text-align: left;
+    }
+
+    .method-section .section-subtitle {
+      color: #a1a1aa;
+      text-align: left;
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .method-card {
+      background: var(--bg-card-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 30px 26px;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .method-card:hover,
+    .method-card.featured {
+      border-color: rgba(129, 140, 248, 0.5);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(129, 140, 248, 0.15);
+      transform: translateY(-4px);
+    }
+
+    .method-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--purple-light);
+      margin-bottom: 18px;
+    }
+
+    .method-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(99, 102, 241, 0.14);
+      border: 1px solid rgba(129, 140, 248, 0.25);
+      color: var(--purple-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .method-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .method-card p {
+      font-size: 14px;
+      color: #a1a1aa;
+      line-height: 1.65;
+    }
+
+    /* ==================== ABOUT ==================== */
+    .about-section {
+      padding: 96px 0;
+      background: var(--bg-white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      align-items: center;
+      gap: 56px;
+    }
+
+    .about-photo-wrap {
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+    }
+
+    .about-photo-card {
+      aspect-ratio: 4 / 5;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid #eef0f4;
+    }
+
+    .about-photo-card img {
+      object-position: center 15%;
+    }
+
+    .about-score-badge {
+      position: absolute;
+      right: -14px;
+      bottom: -14px;
+      background: #141417;
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 16px 22px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .about-score-num {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--purple-light);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .about-score-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+    }
+
+    .about-title {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3vw, 35px);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .about-intro {
+      font-size: 15.5px;
+      color: var(--text-body);
+      line-height: 1.65;
+      margin-bottom: 28px;
+    }
+
+    .about-intro strong {
+      color: var(--text-main);
+    }
+
+    .about-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .about-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+    }
+
+    .check-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--purple-soft);
+      color: var(--purple);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .about-item-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .about-item-desc {
+      font-size: 13.5px;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    /* ==================== PROGRAMS ==================== */
+    .programs-section {
+      padding: 92px 0;
+      background: var(--bg-soft);
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .program-card {
+      background: #ffffff;
+      border: 1.5px solid #e7eaf0;
+      border-radius: 22px;
+      padding: 30px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #c7d2fe;
+    }
+
+    .program-card.featured {
+      border-color: var(--purple);
+      background: linear-gradient(180deg, #fafaff 0%, #ffffff 42%);
+      box-shadow: 0 18px 40px -12px rgba(99, 102, 241, 0.2);
+    }
+
+    .program-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .program-card.featured .program-pill {
+      background: var(--purple);
+      color: #ffffff;
+    }
+
+    .program-card h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .program-desc {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.6;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #eef0f4;
+    }
+
+    .program-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .program-bullets li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.5px;
+      color: #334155;
+      line-height: 1.45;
+    }
+
+    .program-bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--purple);
+    }
+
+    .program-card .btn {
+      width: 100%;
+    }
+
+    /* ==================== PRICING ==================== */
+    .pricing-section {
+      padding: 96px 0;
+      background: var(--bg-white);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .price-card {
+      background: #ffffff;
+      border: 1.5px solid #e7eaf0;
+      border-radius: 24px;
+      padding: 34px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-card.highlight {
+      border-color: var(--purple);
+      box-shadow: 0 20px 44px -14px rgba(99, 102, 241, 0.22);
+    }
+
+    .price-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #475569;
+      margin-bottom: 18px;
+    }
+
+    .price-card.highlight .price-badge {
+      background: var(--purple);
+      color: #ffffff;
+    }
+
+    .price-card h3 {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .price-lead {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.55;
+      margin-bottom: 22px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid #eef0f4;
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3vw, 34px);
+      font-weight: 900;
+      color: var(--text-main);
+    }
+
+    .price-card.highlight .price-amount {
+      color: var(--purple);
+    }
+
+    .price-unit {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .price-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 28px;
+    }
+
+    .price-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    .price-features li strong {
+      color: var(--text-main);
+    }
+
+    .price-card .btn {
+      width: 100%;
+    }
+
+    /* ==================== GALLERY ==================== */
+    .gallery-section {
+      padding: 92px 0;
+      background: var(--bg-soft);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: 18px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #e7eaf0;
+      background: #eef2ff;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 28px 16px 14px;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0) 0%, rgba(15, 23, 42, 0.78) 100%);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      pointer-events: none;
+    }
+
+    /* ==================== REVIEWS ==================== */
+    .reviews-section {
+      padding: 96px 0;
+      background: var(--bg-white);
+    }
+
+    .review-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .filter-pill {
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-body);
+      background: #f1f5f9;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      background: #e2e8f0;
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background: var(--purple);
+      color: #ffffff;
+      box-shadow: 0 8px 20px -6px rgba(99, 102, 241, 0.55);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid #e7eaf0;
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 13.5px;
+      letter-spacing: 1px;
+    }
+
+    .review-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--purple);
+      background: var(--purple-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .review-quote {
+      font-size: 13.8px;
+      color: #334155;
+      line-height: 1.62;
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .review-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--purple-soft);
+      color: var(--purple);
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .review-role {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    .review-ss-btn {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--purple);
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #f5f6ff;
+      flex-shrink: 0;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .review-ss-btn:hover {
+      background: var(--purple);
+      color: #ffffff;
+    }
+
+    /* ==================== BOOKING ==================== */
+    .booking-section {
+      padding: 40px 0 96px;
+      background: var(--bg-white);
+    }
+
+    .booking-card {
+      background: var(--bg-dark);
+      color: #ffffff;
+      border-radius: 28px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      box-shadow: 0 28px 64px rgba(15, 23, 42, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .booking-left {
+      padding: 48px 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .booking-left .eyebrow {
+      color: var(--purple-light);
+    }
+
+    .booking-title {
+      font-family: var(--font-display);
+      font-size: clamp(22px, 2.7vw, 31px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .booking-lead {
+      font-size: 14.5px;
+      color: #a1a1aa;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .info-tiles {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .info-tile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .info-tile.tg-highlight {
+      background: rgba(41, 169, 235, 0.09);
+      border-color: rgba(41, 169, 235, 0.35);
+    }
+
+    .tile-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tile-icon.tg { background: var(--tg); color: #ffffff; }
+    .tile-icon.zoom { background: #2563eb; color: #ffffff; }
+    .tile-icon.purple { background: rgba(99, 102, 241, 0.22); color: var(--purple-light); }
+
+    .tile-sub {
+      font-size: 11.5px;
+      color: #9ca3af;
+      margin-bottom: 2px;
+    }
+
+    .tile-val {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.35;
+    }
+
+    .booking-note {
+      font-size: 12px;
+      color: #8c92a4;
+    }
+
+    .booking-right {
+      padding: 48px 44px;
+      background: #18181d;
+    }
+
+    .tg-quick-box {
+      background: linear-gradient(145deg, rgba(99, 102, 241, 0.14) 0%, rgba(41, 169, 235, 0.1) 100%);
+      border: 1px solid rgba(129, 140, 248, 0.25);
+      border-radius: 18px;
+      padding: 22px;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .tg-quick-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .tg-quick-desc {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .tg-quick-box .btn {
+      width: 100%;
+    }
+
+    .form-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #71717a;
+      font-size: 12px;
+      margin: 20px 0;
+    }
+
+    .form-divider::before,
+    .form-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #d4d4d8;
+      margin-bottom: 7px;
+    }
+
+    .form-input,
+    .form-select {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #23232a;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-input::placeholder {
+      color: #71717a;
+    }
+
+    .form-input:focus,
+    .form-select:focus {
+      border-color: var(--purple-light);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
+    }
+
+    .form-select option {
+      background: #1c1c21;
+      color: #ffffff;
+    }
+
+    .form-submit {
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    .form-consent {
+      text-align: center;
+      font-size: 11.5px;
+      color: #8c92a4;
+      margin-top: 12px;
+    }
+
+    .form-consent button {
+      color: var(--purple-light);
+      text-decoration: underline;
+      font-size: inherit;
+    }
+
+    .form-result {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #ecfdf5;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    .form-result.show {
+      display: block;
+    }
+
+    .form-result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .form-result-actions .btn {
+      flex: 1;
+      padding: 10px 14px;
+      font-size: 13px;
+    }
+
+    .btn-copy-dark {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-copy-dark:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* ==================== FOOTER ==================== */
+    .site-footer {
+      border-top: 1px solid #eef0f4;
+      padding: 28px 0;
+      background: #ffffff;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      color: var(--text-body);
+      font-size: 13px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--purple);
+    }
+
+    .footer-links .tg-link {
+      color: var(--tg-dark);
+      font-weight: 600;
+    }
+
+    /* ==================== MODALS ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 220;
+      background: rgba(10, 12, 18, 0.78);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+      z-index: 5;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.26);
+    }
+
+    /* Lightbox */
+    .lb-box {
+      position: relative;
+      max-width: 860px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lb-media-wrap {
+      position: relative;
+      width: 100%;
+      max-height: 76vh;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #141417;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-media-wrap img {
+      max-height: 76vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+      z-index: 4;
+    }
+
+    .lb-nav:hover {
+      background: var(--purple);
+    }
+
+    .lb-prev { left: 14px; }
+    .lb-next { right: 14px; }
+
+    .lb-meta {
+      margin-top: 14px;
+      color: #e2e8f0;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    /* Screenshot Modal */
+    .ss-box {
+      position: relative;
+      max-width: 460px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .ss-box .modal-close {
+      background: #f1f5f9;
+      color: var(--text-main);
+    }
+
+    .ss-head {
+      padding: 18px 22px;
+      border-bottom: 1px solid #eef0f4;
+      background: #f8fafc;
+    }
+
+    .ss-head-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      padding-right: 36px;
+    }
+
+    .ss-head-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .ss-body {
+      padding: 22px;
+      background: #e9eff7;
+    }
+
+    .ss-real-img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ss-chat-bubble {
+      background: #ffffff;
+      border-radius: 18px 18px 18px 4px;
+      padding: 16px 18px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .ss-chat-sender {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--purple);
+      margin-bottom: 6px;
+    }
+
+    .ss-chat-text {
+      font-size: 14px;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .ss-chat-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      font-size: 11px;
+      color: #64748b;
+    }
+
+    /* Privacy Modal */
+    .privacy-box {
+      position: relative;
+      max-width: 560px;
+      width: 100%;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 28px;
+      color: var(--text-main);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .privacy-box h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-right: 36px;
+    }
+
+    .privacy-box p {
+      font-size: 13.8px;
+      color: var(--text-body);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .privacy-box .modal-close {
+      background: #f1f5f9;
+      color: var(--text-main);
+    }
+
+    /* ==================== COOKIE SYSTEM ==================== */
+    .cookie-banner {
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 20px;
+      z-index: 180;
+      max-width: 1120px;
+      margin: 0 auto;
+      background: rgba(20, 20, 23, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 20px 24px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      opacity: 0;
+      transform: translateY(24px);
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .cookie-banner.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .cookie-banner-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .cookie-icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(99, 102, 241, 0.18);
+      border: 1px solid rgba(129, 140, 248, 0.3);
+      color: var(--purple-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 20px;
+    }
+
+    .cookie-banner-title {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .cookie-banner-text {
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .cookie-link-btn {
+      color: var(--purple-light);
+      text-decoration: underline;
+      font-size: inherit;
+      font-weight: 500;
+    }
+
+    .cookie-link-btn:hover {
+      color: #ffffff;
+    }
+
+    .cookie-banner-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .cookie-btn {
+      padding: 11px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .cookie-btn-primary {
+      background: var(--purple);
+      color: #ffffff;
+      box-shadow: 0 8px 20px -4px rgba(99, 102, 241, 0.45);
+    }
+
+    .cookie-btn-primary:hover {
+      background: var(--purple-dark);
+      transform: translateY(-1px);
+    }
+
+    .cookie-btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .cookie-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .cookie-btn-ghost {
+      background: transparent;
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .cookie-btn-ghost:hover {
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* Cookie Settings Modal */
+    .cookie-modal-box {
+      position: relative;
+      max-width: 560px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 28px;
+      color: var(--text-main);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .cookie-modal-box .modal-close {
+      background: #f1f5f9;
+      color: var(--text-main);
+    }
+
+    .cookie-modal-box h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      padding-right: 36px;
+    }
+
+    .cookie-modal-lead {
+      font-size: 13.5px;
+      color: var(--text-body);
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+
+    .cookie-cat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .cookie-cat-item {
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 16px;
+      background: #f8fafc;
+    }
+
+    .cookie-cat-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .cookie-cat-title-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cookie-cat-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .cookie-always-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--purple);
+      background: var(--purple-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .cookie-cat-desc {
+      font-size: 13px;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-slider {
+      position: absolute;
+      inset: 0;
+      cursor: pointer;
+      background: #cbd5e1;
+      border-radius: 999px;
+      transition: background 0.2s ease;
+    }
+
+    .toggle-slider::before {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      left: 3px;
+      bottom: 3px;
+      background: #ffffff;
+      border-radius: 50%;
+      box-shadow: 0 2px 5px rgba(15, 23, 42, 0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .toggle-switch input:checked + .toggle-slider {
+      background: var(--purple);
+    }
+
+    .toggle-switch input:checked + .toggle-slider::before {
+      transform: translateX(20px);
+    }
+
+    .toggle-switch input:disabled + .toggle-slider {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .cookie-modal-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .cookie-modal-actions .btn {
+      flex: 1;
+      padding: 13px 16px;
+      font-size: 13.5px;
+    }
+
+    .policy-list {
+      margin: 0 0 14px 18px;
+      font-size: 13.5px;
+      color: var(--text-body);
+      line-height: 1.6;
+    }
+
+    .policy-list li {
+      margin-bottom: 6px;
+    }
+
+    .cookie-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 24px;
+      z-index: 250;
+      background: #141417;
+      color: #ffffff;
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.28);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .cookie-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cookie-toast-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      flex-shrink: 0;
+    }
+
+    /* ==================== RESPONSIVE ==================== */
+    @media (max-width: 1080px) {
+      .header-nav {
+        gap: 13px;
+      }
+      .nav-link {
+        font-size: 12.5px;
+      }
+      .header-tg-btn {
+        padding: 9px 13px;
+        font-size: 12.5px;
+      }
+    }
+
+    @media (max-width: 920px) {
+      .header-nav {
+        display: none;
+      }
+      .nav-toggle {
+        display: inline-flex;
+      }
+      .hero-grid,
+      .about-grid,
+      .booking-card {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .hero-visual,
+      .about-photo-wrap {
+        margin: 0 auto;
+      }
+      .hero-zoom-float {
+        left: 12px;
+        bottom: 12px;
+      }
+      .about-score-badge {
+        right: 12px;
+        bottom: 12px;
+      }
+      .method-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .booking-left {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .booking-left,
+      .booking-right {
+        padding: 32px 26px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 18px;
+      }
+      .hero-section {
+        padding: 36px 0 60px;
+      }
+      .method-section,
+      .about-section,
+      .programs-section,
+      .pricing-section,
+      .gallery-section,
+      .reviews-section {
+        padding: 64px 0;
+      }
+      .method-grid,
+      .programs-grid,
+      .pricing-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .booking-left,
+      .booking-right {
+        padding: 28px 22px;
+      }
+      .cookie-banner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 18px;
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+      }
+      .cookie-banner-actions {
+        flex-wrap: wrap;
+      }
+      .cookie-btn {
+        flex: 1;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-metrics {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .cookie-modal-actions {
+        flex-direction: column;
+      }
+      .cookie-toast {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .brand-name {
+        font-size: 14px;
+      }
+      .header-tg-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+      }
+      .hero-btns .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="МАКСИМУМ — на главную">
+        <span class="brand-mark">Σ</span>
+        <span class="brand-name">МАКСИМУМ</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#about" class="nav-link">О преподавателе</a>
+        <a href="#method" class="nav-link">Методика</a>
+        <a href="#programs" class="nav-link">Программы</a>
+        <a href="#pricing" class="nav-link">Форматы и цены</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#booking" class="nav-link">Запись в ЛС</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="btn btn-tg header-tg-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2L11 13"></path>
+            <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+          </svg>
+          <span>ЛС @youkristin</span>
+        </a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <div class="mobile-menu-links">
+        <a href="#about" class="mobile-nav-link">О преподавателе</a>
+        <a href="#method" class="mobile-nav-link">Методика ОГЭ и ЕГЭ</a>
+        <a href="#programs" class="mobile-nav-link">Программы подготовки</a>
+        <a href="#pricing" class="mobile-nav-link">Форматы и цены</a>
+        <a href="#gallery" class="mobile-nav-link">Галерея</a>
+        <a href="#reviews" class="mobile-nav-link">Отзывы</a>
+        <a href="#booking" class="mobile-nav-link">Запись в ЛС</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>ОГЭ И ЕГЭ МАТЕМАТИКА (9–11 КЛАССЫ) · ОНЛАЙН В ZOOM</span>
+          </div>
+
+          <h1 class="hero-title">
+            БОЛЬШЕ, ЧЕМ<br />
+            ПРОСТО РЕПЕТИТОР<br />
+            ПО МАТЕМАТИКЕ
+          </h1>
+
+          <p class="hero-text">
+            Специализированная подготовка <strong>к ОГЭ и ЕГЭ по математике онлайн в Zoom</strong>. Индивидуальные занятия (3 000 ₽ / 60 мин) и микрогруппы до 4 человек (1 500 ₽ / 60 мин). Помогаю глубоко понять предмет, закрыть пробелы и сдать экзамен на 80+ баллов для поступления на бюджет.
+          </p>
+
+          <div class="hero-btns">
+            <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="btn btn-tg">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+              </svg>
+              <span>Записаться в ЛС @youkristin</span>
+            </a>
+            <a href="#pricing" class="btn btn-outline">Форматы и цены</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">3 000 ₽</div>
+              <div class="metric-label">Индивидуально в Zoom / 60 мин</div>
+            </div>
+            <div>
+              <div class="metric-val">1 500 ₽</div>
+              <div class="metric-label">Мини-группа до 4 чел. / 60 мин</div>
+            </div>
+            <div>
+              <div class="metric-val dark">80+</div>
+              <div class="metric-label">Целевой балл ЕГЭ Профиль</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Single Portrait Photo -->
+        <div class="hero-visual">
+          <div class="hero-zoom-badge">Zoom · Онлайн</div>
+          <div class="hero-photo-card">
+            <div class="photo-frame">
+              <img data-local-base="q" alt="Кристина Юрьевна — репетитор по математике" />
+              <div class="photo-placeholder">
+                <div class="photo-placeholder-badge">Σ</div>
+                <div class="photo-placeholder-title">Фото q.jpg</div>
+                <div class="photo-placeholder-sub">Положите файл q.jpg рядом с index.html</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-zoom-float">
+            <div class="zoom-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+              </svg>
+            </div>
+            <div>
+              <div class="zoom-float-title">Онлайн в Zoom</div>
+              <div class="zoom-float-sub">Индивидуально и группы до 4 чел.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== METHODOLOGY ==================== -->
+    <section id="method" class="method-section">
+      <div class="container">
+        <div class="method-head">
+          <div class="eyebrow">МЕТОДОЛОГИЯ ПОДГОТОВКИ К ОГЭ И ЕГЭ</div>
+          <h2 class="section-title">ЧТО ПРОИСХОДИТ, КОГДА МЫ ОБЪЕДИНЯЕМ УСИЛИЯ?</h2>
+          <p class="section-subtitle">
+            ОГЭ и ЕГЭ по математике перестают казаться лотереей. Мы пошагово разбираем структуру заданий первой и второй части ФИПИ до полного автоматизма.
+          </p>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card featured">
+            <div class="method-tag">01 / МЕТОДИКА</div>
+            <div class="method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path>
+              </svg>
+            </div>
+            <h3>Понятные объяснения</h3>
+            <p>
+              Разбираем темы ОГЭ и ЕГЭ простым языком без лишней «воды». Никакой механической зубрежки — только логика и рабочие алгоритмы решений.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-tag">02 / ПСИХОЛОГИЯ</div>
+            <div class="method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Уверенность в себе</h3>
+            <p>
+              Избавляемся от страха перед экзаменом, стресса и волнения. На занятиях создана дружелюбная атмосфера: можно задавать вопросы хоть сто раз, отрабатывая тайм-менеджмент и правильное оформление на реальных бланках.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-tag">03 / РЕЗУЛЬТАТ</div>
+            <div class="method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <h3>Результат</h3>
+            <p>
+              Высокие баллы на ОГЭ и ЕГЭ и гарантированное поступление на бюджетные места в престижные вузы (МГТУ ГА, ИрГУПС, ВШЭ, Бауманка и др.). Стабильный рост от +20 до +40 первичных баллов за курс.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-photo-wrap">
+          <div class="about-photo-card">
+            <div class="photo-frame">
+              <img data-local-base="i" alt="Кристина Юрьевна — преподаватель математики" />
+              <div class="photo-placeholder">
+                <div class="photo-placeholder-badge">Σ</div>
+                <div class="photo-placeholder-title">Фото i.jpg</div>
+                <div class="photo-placeholder-sub">Положите файл i.jpg рядом с index.html</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-score-badge">
+            <div class="about-score-num">80+</div>
+            <div class="about-score-label">Баллов — средний результат профиля</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="eyebrow">СПЕЦИАЛИСТ ПО ОГЭ И ЕГЭ (9–11 КЛАССЫ)</div>
+          <h2 class="about-title">
+            Кристина Юрьевна — подготовка к ОГЭ и ЕГЭ по математике на результат
+          </h2>
+          <p class="about-intro">
+            Я специализируюсь <strong>на ЕГЭ и ОГЭ по математике</strong>. Это позволяет держать руку на пульсе всех критериев проверки ФИПИ, изменений в спецификациях и типовых ловушек экзаменационных вариантов.
+          </p>
+
+          <div class="about-list">
+            <div class="about-item">
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <div>
+                <div class="about-item-title">Узкий профиль и экспертиза ОГЭ и ЕГЭ</div>
+                <div class="about-item-desc">Не распыляюсь на другие классы: работаю только с 9–11 классами (ОГЭ, Профиль и База) и выпускниками прошлых лет.</div>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <div>
+                <div class="about-item-title">Отработка второй части (задания 13–19)</div>
+                <div class="about-item-desc">Учимся брать максимум баллов на уравнениях, неравенствах, параметрах и финансовой математике.</div>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <div>
+                <div class="about-item-title">Личное общение и поддержка в Telegram</div>
+                <div class="about-item-desc">Запись и проверка домашних заданий проходят в ЛС Telegram <strong>@youkristin</strong> без посредников.</div>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <div>
+                <div class="about-item-title">Онлайн в Zoom: индивидуально и группы до 4 человек</div>
+                <div class="about-item-desc">Удобный формат с интерактивной доской и видеозаписью: индивидуальные уроки (3 000 ₽ / 60 мин) и мини-группы до 4 человек (1 500 ₽ / 60 мин).</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="btn btn-tg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13"></path>
+              <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+            </svg>
+            <span>Написать в ЛС @youkristin</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROGRAMS ==================== -->
+    <section id="programs" class="programs-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">ПРОГРАММЫ ПОДГОТОВКИ К ЭКЗАМЕНУ</div>
+          <h2 class="section-title">Форматы подготовки к ОГЭ и ЕГЭ</h2>
+          <p class="section-subtitle">
+            Сфокусированные программы для 9, 10 и 11 классов. Запись ведется напрямую в личные сообщения Telegram.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card featured">
+            <div>
+              <span class="program-pill">11 класс · Профиль 80+</span>
+              <h3>ЕГЭ Профиль: 80+ баллов</h3>
+              <p class="program-desc">
+                Интенсивный курс для поступающих на бюджет в ведущие вузы. Полная отработка 1-й части без потерь баллов и штурм 2-й части (13–19).
+              </p>
+              <ul class="program-bullets">
+                <li>Уравнения (13), неравенства (15), финансы (16)</li>
+                <li>Параметры (18) и теория чисел (19)</li>
+                <li>Отработка критериев проверяющих экспертов</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-tg choose-program-btn" data-program="ЕГЭ Профиль (11 класс)">
+              Записаться в ЛС @youkristin
+            </button>
+          </article>
+
+          <article class="program-card">
+            <div>
+              <span class="program-pill">10 класс · Системный старт</span>
+              <h3>ЕГЭ Профиль с 10 класса</h3>
+              <p class="program-desc">
+                Двухгодичная планомерная подготовка без аврала и ночных зубрежек. Закрытие пробелов и заблаговременное освоение тригонометрии и стереометрии.
+              </p>
+              <ul class="program-bullets">
+                <li>Спокойный темп и прочный фундамент</li>
+                <li>Освоение 70% базы ЕГЭ уже в 10 классе</li>
+                <li>Максимальная уверенность в 11 классе</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline choose-program-btn" data-program="ЕГЭ Профиль с 10 класса">
+              Записаться в ЛС @youkristin
+            </button>
+          </article>
+
+          <article class="program-card">
+            <div>
+              <span class="program-pill">10–11 класс · База на 5</span>
+              <h3>ЕГЭ Базовая математика</h3>
+              <p class="program-desc">
+                Подготовка для тех, кому математика нужна для аттестата. Пошаговый разбор всех 21 заданий, снятие страха и уверенная пятерка.
+              </p>
+              <ul class="program-bullets">
+                <li>Снятие барьера «я не технарь»</li>
+                <li>Решение без арифметических ошибок</li>
+                <li>Гарантия сдачи на высший балл</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline choose-program-btn" data-program="ЕГЭ Базовая математика (10–11 класс)">
+              Записаться в ЛС @youkristin
+            </button>
+          </article>
+
+          <article class="program-card">
+            <div>
+              <span class="program-pill">9 класс · ОГЭ на 4 и 5</span>
+              <h3>ОГЭ по математике</h3>
+              <p class="program-desc">
+                Системная подготовка к ОГЭ с нуля или на высший балл. Закрываем школьные пробелы по алгебре и геометрии, отрабатываем практические задачи и вторую часть.
+              </p>
+              <ul class="program-bullets">
+                <li>Уверенный разбор задач №1–19 и геометрии</li>
+                <li>Подготовка ко 2-й части (№20–25) на оценку «5»</li>
+                <li>Отработка бланков ФИПИ без стресса и спешки</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline choose-program-btn" data-program="ОГЭ по математике (9 класс)">
+              Записаться в ЛС @youkristin
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRICING ==================== -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">ОНЛАЙН-УРОКИ В ZOOM</div>
+          <h2 class="section-title">ФОРМАТЫ ЗАНЯТИЙ И СТОИМОСТЬ</h2>
+          <p class="section-subtitle">
+            Все уроки проходят онлайн в Zoom с использованием интерактивной доски и графического планшета. Выберите оптимальный формат подготовки к ОГЭ и ЕГЭ.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div>
+              <span class="price-badge">1 на 1 с репетитором · Zoom</span>
+              <h3>Индивидуальное занятие</h3>
+              <p class="price-lead">
+                Максимальная концентрация преподавателя на вашем темпе, пробелах и стратегии поступления в целевой вуз.
+              </p>
+              <div class="price-row">
+                <span class="price-amount">3 000 ₽</span>
+                <span class="price-unit">/ 60 минут</span>
+              </div>
+              <ul class="price-features">
+                <li><span class="check-badge">✓</span><span><strong>100% внимания репетитора</strong> только вам на протяжении всего урока</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Точечная ликвидация пробелов</strong> по сложным темам алгебры и геометрии</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Глубокий разбор 2-й части</strong> ОГЭ и ЕГЭ: уравнения, неравенства, параметры, геометрия</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Индивидуальный график</strong> и адаптивная скорость прохождения тем</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Персональные домашние задания</strong> с подробной обратной связью в Telegram</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-purple choose-format-btn" data-format="Индивидуально в Zoom (3 000 ₽ / 60 мин)">
+              Записаться индивидуально (3 000 ₽)
+            </button>
+          </article>
+
+          <article class="price-card highlight">
+            <div>
+              <span class="price-badge">★ Выгодный выбор · до 4 человек в Zoom</span>
+              <h3>Мини-группа до 4 человек</h3>
+              <p class="price-lead">
+                Эффективная работа в микрогруппе равного уровня: здоровая мотивация, взаимная поддержка и разбор решений каждого ученика.
+              </p>
+              <div class="price-row">
+                <span class="price-amount">1 500 ₽</span>
+                <span class="price-unit">/ 60 минут</span>
+              </div>
+              <ul class="price-features">
+                <li><span class="check-badge">✓</span><span><strong>Строго до 4 человек</strong> — каждый ученик успевает ответить и решить задачи у доски</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Формирование групп по уровню</strong> после вводного тестирования знаний</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Активная работа у интерактивной доски</strong> Zoom в режиме реального времени</span></li>
+                <li><span class="check-badge">✓</span><span><strong>В 2 раза выгоднее</strong> при сохранении персонального контроля преподавателя</span></li>
+                <li><span class="check-badge">✓</span><span><strong>Общий чат микрогруппы в Telegram</strong> для разбора вопросов между занятиями</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-tg choose-format-btn" data-format="Мини-группа до 4 человек в Zoom (1 500 ₽ / 60 мин)">
+              Записаться в мини-группу (1 500 ₽)
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">РАБОЧАЯ АТМОСФЕРА</div>
+          <h2 class="section-title">ПРОФЕССИОНАЛИЗМ И КОМФОРТНАЯ АТМОСФЕРА</h2>
+          <p class="section-subtitle">
+            Каждое занятие проходит в располагающей обстановке. Комфортное пространство, где разбор вариантов ОГЭ и ЕГЭ становится понятным и увлекательным.
+          </p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== REVIEWS ==================== -->
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">ДОВЕРИЕ РОДИТЕЛЕЙ И УЧЕНИКОВ</div>
+          <h2 class="section-title">ОТЗЫВЫ РОДИТЕЛЕЙ И УЧЕНИКОВ</h2>
+          <p class="section-subtitle">
+            Подлинные истории успехов, оценок за четверти, сдачи экзаменов и поступления в вузы на бюджет.
+          </p>
+        </div>
+
+        <div id="review-filters" class="review-filters" role="tablist" aria-label="Фильтр отзывов">
+          <button type="button" class="filter-pill active" data-filter="all">Все отзывы (10)</button>
+          <button type="button" class="filter-pill" data-filter="parents">От родителей</button>
+          <button type="button" class="filter-pill" data-filter="students">От учеников</button>
+          <button type="button" class="filter-pill" data-filter="exams">Экзамены и оценки</button>
+        </div>
+
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOKING ==================== -->
+    <section id="booking" class="booking-section">
+      <div class="container">
+        <div class="booking-card">
+          <div class="booking-left">
+            <div>
+              <div class="eyebrow">ПРЯМОЙ КОНТАКТ С ПРЕПОДАВАТЕЛЕМ</div>
+              <h2 class="booking-title">Запись на подготовку к ОГЭ и ЕГЭ в личные сообщения</h2>
+              <p class="booking-lead">
+                Для быстрой записи напишите мне напрямую в Telegram. Мы обсудим вашу текущую ситуацию, цели по баллам и выберем удобное время для вводного урока.
+              </p>
+
+              <div class="info-tiles">
+                <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="info-tile tg-highlight">
+                  <span class="tile-icon tg" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 2L11 13"></path>
+                      <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="tile-sub">Telegram (личные сообщения для записи)</div>
+                    <div class="tile-val">@youkristin</div>
+                  </div>
+                </a>
+
+                <div class="info-tile">
+                  <span class="tile-icon zoom" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                      <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="tile-sub">Форматы в Zoom &amp; Стоимость</div>
+                    <div class="tile-val">Индивидуально: 3 000 ₽ / 60 мин<br />Мини-группа до 4 чел.: 1 500 ₽ / 60 мин</div>
+                  </div>
+                </div>
+
+                <div class="info-tile">
+                  <span class="tile-icon purple" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <polyline points="12 7 12 12 15 15"></polyline>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="tile-sub">Режим ответов в Telegram</div>
+                    <div class="tile-val">Пн–Сб: обычно отвечаю в течение 15 минут</div>
+                  </div>
+                </div>
+
+                <div class="info-tile">
+                  <span class="tile-icon purple" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="tile-sub">Специализация</div>
+                    <div class="tile-val">ОГЭ и ЕГЭ по математике (9–11 классы)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-note">
+              ✓ Без чат-ботов и менеджеров: диалог ведет лично Кристина Юрьевна
+            </div>
+          </div>
+
+          <div class="booking-right">
+            <div class="tg-quick-box">
+              <div class="tg-quick-title">Записаться через Telegram ЛС</div>
+              <p class="tg-quick-desc">
+                Нажмите кнопку ниже, чтобы сразу открыть личный диалог с Кристиной Юрьевной в Telegram:
+              </p>
+              <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="btn btn-tg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13"></path>
+                  <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+                </svg>
+                <span>Написать в Telegram @youkristin</span>
+              </a>
+            </div>
+
+            <div class="form-divider">или выберите формат и оставьте контакт</div>
+
+            <form id="booking-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="input-name">Ваше имя *</label>
+                <input id="input-name" class="form-input" type="text" placeholder="Например, Анна или Михаил" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="input-contact">Ваш Telegram (@username) или телефон *</label>
+                <input id="input-contact" class="form-input" type="text" placeholder="@username или +7 (999) 000-00-00" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="select-format">Формат занятий в Zoom *</label>
+                <select id="select-format" class="form-select" required>
+                  <option value="">Выберите формат в Zoom</option>
+                  <option value="Индивидуально в Zoom (3 000 ₽ / 60 мин)">Индивидуально в Zoom (3 000 ₽ / 60 мин)</option>
+                  <option value="Мини-группа до 4 человек в Zoom (1 500 ₽ / 60 мин)">Мини-группа до 4 человек в Zoom (1 500 ₽ / 60 мин)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="select-program">Класс / направление *</label>
+                <select id="select-program" class="form-select" required>
+                  <option value="">Выберите направление ОГЭ / ЕГЭ</option>
+                  <option value="ЕГЭ Профиль (11 класс)">ЕГЭ Профиль (11 класс)</option>
+                  <option value="ЕГЭ Профиль с 10 класса">ЕГЭ Профиль с 10 класса</option>
+                  <option value="ЕГЭ Базовая математика (10–11 класс)">ЕГЭ Базовая математика (10–11 класс)</option>
+                  <option value="ОГЭ по математике (9 класс)">ОГЭ по математике (9 класс)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-purple form-submit">Запросить связь в Telegram</button>
+
+              <p class="form-consent">
+                Нажимая кнопку, вы соглашаетесь с
+                <button type="button" class="open-privacy-btn">Политикой конфиденциальности</button>
+              </p>
+
+              <div id="form-result" class="form-result" role="status" aria-live="polite">
+                <div id="form-result-text"></div>
+                <div id="form-result-actions" class="form-result-actions">
+                  <a id="tg-direct-link" href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Открыть Telegram</a>
+                  <button type="button" id="copy-msg-btn" class="btn btn-copy-dark">Скопировать текст</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 МАКСИМУМ — Подготовка к ОГЭ и ЕГЭ по математике с Кристиной Юрьевной</div>
+      <div class="footer-links">
+        <a href="https://t.me/youkristin" target="_blank" rel="noopener noreferrer" class="tg-link">Telegram @youkristin</a>
+        <button type="button" class="open-privacy-btn">Политика конфиденциальности</button>
+        <button type="button" class="open-cookie-policy-btn">Политика Cookie</button>
+        <button type="button" class="open-cookie-settings-btn">Настройки Cookie</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== COOKIE BANNER ==================== -->
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Уведомление об использовании файлов cookie">
+    <div class="cookie-banner-info">
+      <div class="cookie-icon-wrap" aria-hidden="true">🍪</div>
+      <div>
+        <div class="cookie-banner-title">Мы используем файлы cookie</div>
+        <p class="cookie-banner-text">
+          Этот сайт использует файлы cookie для корректной работы интерфейса, сохранения выбранных настроек и улучшения качества сервиса. Подробнее — в
+          <button type="button" class="cookie-link-btn open-cookie-policy-btn">Политике использования cookie</button>.
+        </p>
+      </div>
+    </div>
+    <div class="cookie-banner-actions">
+      <button type="button" id="cookie-accept-all" class="cookie-btn cookie-btn-primary">Принять все</button>
+      <button type="button" id="cookie-only-essential" class="cookie-btn cookie-btn-secondary">Только необходимые</button>
+      <button type="button" id="cookie-open-settings" class="cookie-btn cookie-btn-ghost">Настроить</button>
+    </div>
+  </div>
+
+  <!-- ==================== COOKIE SETTINGS MODAL ==================== -->
+  <div id="cookie-settings-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Настройки файлов cookie">
+    <div class="cookie-modal-box">
+      <button type="button" id="cookie-settings-close" class="modal-close" aria-label="Закрыть">✕</button>
+      <h3>Настройки файлов cookie</h3>
+      <p class="cookie-modal-lead">
+        Выберите, какие категории файлов cookie вы разрешаете использовать на сайте «МАКСИМУМ». Вы можете изменить свой выбор в любой момент через ссылку в подвале сайта.
+      </p>
+
+      <div class="cookie-cat-list">
+        <div class="cookie-cat-item">
+          <div class="cookie-cat-head">
+            <div class="cookie-cat-title-wrap">
+              <span class="cookie-cat-title">Необходимые cookie</span>
+              <span class="cookie-always-badge">Всегда активны</span>
+            </div>
+            <label class="toggle-switch" aria-label="Необходимые cookie всегда активны">
+              <input type="checkbox" checked disabled />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <p class="cookie-cat-desc">
+            Обеспечивают базовую работу сайта, корректное отображение модальных окон и сохранение вашего выбора согласия.
+          </p>
+        </div>
+
+        <div class="cookie-cat-item">
+          <div class="cookie-cat-head">
+            <span class="cookie-cat-title">Функциональные cookie</span>
+            <label class="toggle-switch" aria-label="Переключить функциональные cookie">
+              <input type="checkbox" id="toggle-functional" checked />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <p class="cookie-cat-desc">
+            Запоминают выбранный фильтр отзывов и удобные настройки интерфейса при повторном посещении сайта.
+          </p>
+        </div>
+
+        <div class="cookie-cat-item">
+          <div class="cookie-cat-head">
+            <span class="cookie-cat-title">Аналитические cookie</span>
+            <label class="toggle-switch" aria-label="Переключить аналитические cookie">
+              <input type="checkbox" id="toggle-analytics" />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <p class="cookie-cat-desc">
+            Помогают понимать, какие разделы сайта наиболее полезны ученикам и родителям, в обезличенном виде.
+          </p>
+        </div>
+      </div>
+
+      <div class="cookie-modal-actions">
+        <button type="button" id="cookie-save-prefs" class="btn btn-outline">Сохранить выбор</button>
+        <button type="button" id="cookie-modal-accept-all" class="btn btn-purple">Принять все</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== COOKIE POLICY MODAL ==================== -->
+  <div id="cookie-policy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Политика использования файлов cookie">
+    <div class="cookie-modal-box">
+      <button type="button" id="cookie-policy-close" class="modal-close" aria-label="Закрыть">✕</button>
+      <h3>Политика использования файлов cookie</h3>
+      <p class="cookie-modal-lead">
+        Настоящая политика объясняет, как сайт «МАКСИМУМ» (преподаватель Кристина Юрьевна, Telegram @youkristin) использует файлы cookie и локальное хранилище браузера в соответствии с требованиями Федерального закона № 152-ФЗ «О персональных данных».
+      </p>
+      <p style="font-size:13.5px;font-weight:700;margin-bottom:8px;">Какие категории cookie мы используем:</p>
+      <ul class="policy-list">
+        <li><strong>Необходимые cookie:</strong> хранят факт вашего согласия (<code>maximum_cookie_consent</code>) и обеспечивают стабильную работу интерфейса.</li>
+        <li><strong>Функциональные cookie:</strong> сохраняют выбранный вами фильтр в разделе «Отзывы» (<code>maximum_review_filter</code>) для удобства при следующем визите.</li>
+        <li><strong>Аналитические cookie:</strong> используются исключительно в обезличенном виде для оценки полезности разделов сайта и улучшения подачи материалов.</li>
+      </ul>
+      <p class="cookie-modal-lead" style="margin-bottom:0;">
+        Вы можете в любой момент изменить или отозвать согласие, нажав «Настройки Cookie» в нижней части страницы, а также удалить cookie через настройки вашего браузера.
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST ==================== -->
+  <div id="cookie-toast" class="cookie-toast" role="status" aria-live="polite">
+    <span class="cookie-toast-dot"></span>
+    <span id="cookie-toast-text">Настройки cookie сохранены</span>
+  </div>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div id="lb-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+    <div class="lb-box">
+      <button type="button" id="lb-close" class="modal-close" aria-label="Закрыть">✕</button>
+      <div class="lb-media-wrap">
+        <button type="button" id="lb-prev" class="lb-nav lb-prev" aria-label="Предыдущее фото">‹</button>
+        <img id="lb-img" src="" alt="" />
+        <button type="button" id="lb-next" class="lb-nav lb-next" aria-label="Следующее фото">›</button>
+      </div>
+      <div id="lb-meta" class="lb-meta"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SCREENSHOT MODAL ==================== -->
+  <div id="ss-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Скриншот отзыва">
+    <div class="ss-box">
+      <button type="button" id="ss-close" class="modal-close" aria-label="Закрыть">✕</button>
+      <div class="ss-head">
+        <div id="ss-title" class="ss-head-title">Отзыв</div>
+        <div id="ss-sub" class="ss-head-sub">Подтвержденный отзыв ученика / родителя</div>
+      </div>
+      <div id="ss-body" class="ss-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== PRIVACY MODAL ==================== -->
+  <div id="privacy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Политика конфиденциальности">
+    <div class="privacy-box">
+      <button type="button" id="privacy-close" class="modal-close" aria-label="Закрыть">✕</button>
+      <h3>Политика конфиденциальности</h3>
+      <p>
+        Настоящая политика составлена в соответствии с требованиями Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных».
+      </p>
+      <p>
+        Ваше имя и контактные данные (Telegram или телефон) используются исключительно для прямой связи с преподавателем Кристиной Юрьевной (@youkristin) и согласования времени вводного занятия.
+      </p>
+      <p>
+        Данные не передаются третьим лицам и не используются для рекламных рассылок.
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPT ==================== -->
+  <script>
+    (function () {
+      const PROBE_EXTS = ['.jpg', '.JPG', '.jpeg', '.png', '.PNG', '.webp'];
+
+      /* 1. Утилита безопасного поиска локального изображения по базовому имени */
+      function probeLocalImage(baseName) {
+        return new Promise((resolve) => {
+          let index = 0;
+          function tryNext() {
+            if (index >= PROBE_EXTS.length) {
+              resolve(null);
+              return;
+            }
+            const src = baseName + PROBE_EXTS[index++];
+            const img = new Image();
+            img.onload = () => resolve(src);
+            img.onerror = tryNext;
+            img.src = src;
+          }
+          tryNext();
+        });
+      }
+
+      /* 2. Загрузка основных локальных фото (Hero q.jpg и About i.jpg) */
+      document.querySelectorAll('img[data-local-base]').forEach((imgEl) => {
+        const base = imgEl.getAttribute('data-local-base');
+        const placeholder = imgEl.parentElement.querySelector('.photo-placeholder');
+        imgEl.style.display = 'none';
+        probeLocalImage(base).then((foundSrc) => {
+          if (foundSrc) {
+            imgEl.src = foundSrc;
+            imgEl.style.display = 'block';
+            if (placeholder) placeholder.style.display = 'none';
+          }
+        });
+      });
+
+      /* 3. Мобильное меню и подсветка активного пункта при скролле */
+      const navToggle = document.getElementById('nav-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const navLinks = Array.from(document.querySelectorAll('.header-nav .nav-link, .mobile-nav-link'));
+
+      navToggle.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      const sectionIds = ['about', 'method', 'programs', 'pricing', 'gallery', 'reviews', 'booking'];
+      function updateActiveNav() {
+        const scrollPos = window.scrollY + 130;
+        let currentId = '';
+        sectionIds.forEach((id) => {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollPos) {
+            currentId = id;
+          }
+        });
+        navLinks.forEach((link) => {
+          const hrefId = link.getAttribute('href').replace('#', '');
+          link.classList.toggle('active', hrefId === currentId);
+        });
+      }
+      window.addEventListener('scroll', updateActiveNav, { passive: true });
+      updateActiveNav();
+
+      /* 4. Галерея (порядок: r, q, w + автодогрузка photo1..photo15) и лайтбокс */
+      const galleryGrid = document.getElementById('gallery-grid');
+      const lbModal = document.getElementById('lb-modal');
+      const lbImg = document.getElementById('lb-img');
+      const lbMeta = document.getElementById('lb-meta');
+      let currentLb = 0;
+
+      const galleryItems = [
+        { base: 'r', caption: 'Индивидуальный разбор задач и работа с материалами', pos: 'center 20%', src: null },
+        { base: 'q', caption: 'Комфортная и дружелюбная атмосфера на каждом уроке', pos: 'center 15%', src: null },
+        { base: 'w', caption: 'Методические материалы ФИПИ и авторские схемы', pos: 'center 25%', src: null }
+      ];
+
+      function renderGallery() {
+        galleryGrid.innerHTML = '';
+        galleryItems.forEach((item, idx) => {
+          const card = document.createElement('div');
+          card.className = 'gallery-item';
+          card.setAttribute('role', 'button');
+          card.setAttribute('tabindex', '0');
+          card.setAttribute('aria-label', item.caption);
+
+          const frame = document.createElement('div');
+          frame.className = 'photo-frame';
+
+          if (item.src) {
+            const img = document.createElement('img');
+            img.src = item.src;
+            img.alt = item.caption;
+            img.style.objectPosition = item.pos || 'center center';
+            frame.appendChild(img);
+          } else {
+            frame.innerHTML = `
+              <div class="photo-placeholder">
+                <div class="photo-placeholder-badge">Σ</div>
+                <div class="photo-placeholder-title">Фото ${item.base}.jpg</div>
+                <div class="photo-placeholder-sub">Положите ${item.base}.jpg рядом с index.html</div>
+              </div>
+            `;
+          }
+
+          card.appendChild(frame);
+
+          if (item.caption) {
+            const cap = document.createElement('div');
+            cap.className = 'gallery-caption';
+            cap.textContent = item.caption;
+            card.appendChild(cap);
+          }
+
+          const openThis = () => {
+            if (!item.src) return;
+            currentLb = idx;
+            renderLightbox();
+            lbModal.classList.add('open');
+          };
+
+          card.addEventListener('click', openThis);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openThis();
+            }
+          });
+
+          galleryGrid.appendChild(card);
+        });
+      }
+
+      function renderLightbox() {
+        const available = galleryItems.filter((item) => Boolean(item.src));
+        if (!available.length) return;
+        const activeList = galleryItems;
+        const len = activeList.length;
+        currentLb = ((currentLb % len) + len) % len;
+        let guard = 0;
+        while (!activeList[currentLb].src && guard < len) {
+          currentLb = (currentLb + 1) % len;
+          guard++;
+        }
+        const current = activeList[currentLb];
+        lbImg.src = current.src;
+        lbImg.alt = current.caption || 'Фото из галереи';
+        lbMeta.textContent = `${current.caption || 'Рабочая атмосфера'} (${currentLb + 1} / ${len})`;
+      }
+
+      renderGallery();
+
+      // Пробуем загрузить базовые фото r, q, w
+      galleryItems.forEach((item) => {
+        probeLocalImage(item.base).then((foundSrc) => {
+          if (foundSrc) {
+            item.src = foundSrc;
+            renderGallery();
+          }
+        });
+      });
+
+      // Автодогрузка дополнительных фото photo1..photo15
+      for (let n = 1; n <= 15; n++) {
+        const base = 'photo' + n;
+        probeLocalImage(base).then((foundSrc) => {
+          if (foundSrc) {
+            galleryItems.push({
+              base,
+              caption: `Фотография занятий #${n}`,
+              pos: 'center center',
+              src: foundSrc
+            });
+            renderGallery();
+          }
+        });
+      }
+
+      document.getElementById('lb-close').addEventListener('click', () => lbModal.classList.remove('open'));
+      document.getElementById('lb-prev').addEventListener('click', () => { currentLb--; renderLightbox(); });
+      document.getElementById('lb-next').addEventListener('click', () => { currentLb++; renderLightbox(); });
+      lbModal.addEventListener('click', (e) => { if (e.target === lbModal) lbModal.classList.remove('open'); });
+
+      /* 5. Отзывы (все 10 отзывов + фильтры + модалка скриншота) */
+      const REVIEWS = [
+        {
+          id: 1,
+          name: 'Александра',
+          role: 'Мама ученицы · 2-й год занятий',
+          initial: 'А',
+          tag: 'Дистанционно',
+          categories: ['parents'],
+          text: '«Кристина Юрьевна, хороший педагог и замечательный человек! Всегда очень ответственна и пунктуальна, хорошо и понятно объясняет материал. Контакт с ребенком нашла сразу, занимается второй год, посещает занятия с удовольствием. Сначала занимались очно, затем перешли на дистанционный формат занятий. На уроке получается выполнять большой объем работы.»'
+        },
+        {
+          id: 2,
+          name: 'Ирина',
+          role: 'Мама Марии',
+          initial: 'И',
+          tag: 'Продолжаем подготовку',
+          categories: ['parents'],
+          text: '«Хочу Вам сказать большое спасибо за проделанную работу. Мария очень довольна результатом. Занятия с Вами ей очень помогают в учебе. Нам бы очень хотелось на следующий год с Вами продолжить заниматься.»'
+        },
+        {
+          id: 3,
+          name: 'Полина',
+          role: 'Ученица',
+          initial: 'П',
+          tag: 'В основном 4 и 5',
+          categories: ['students', 'exams'],
+          text: '«Занимаюсь с репетитором по математике и очень довольна результатом. Уроки проходят в спокойной и дружелюбной атмосфере, благодаря чему материал усваивается легко. Всё объясняется понятно и просто, без лишней "воды". Благодаря занятиям мои оценки стали заметно лучше — теперь получаю в основном 4 и 5. Рекомендую этого преподавателя всем, кто хочет подтянуть математику без стресса!»'
+        },
+        {
+          id: 4,
+          name: 'Ольга',
+          role: 'Мама Алексея (подготовка к экзаменам)',
+          initial: 'О',
+          tag: 'Алгебра и геометрия 4',
+          categories: ['parents', 'exams'],
+          text: '«Хочу выразить Вам огромную благодарность за занятия с Алексеем! Впервые я увидела результат! И по алгебре, и по геометрии 4 за четверть. До этого к репетитору ходили 2 года назад, толку не было.»'
+        },
+        {
+          id: 5,
+          name: 'Анна Сергеевна',
+          role: 'Мама Алисы',
+          initial: 'А',
+          tag: 'Сдала на 4',
+          categories: ['parents', 'exams'],
+          text: '«Спасибо Вам большое, Кристина Юрьевна! Алиса понимала математику только благодаря Вам! Сдала на 4.»'
+        },
+        {
+          id: 6,
+          name: 'Лиза',
+          role: 'Ученица (подготовка на высший балл)',
+          initial: 'Л',
+          tag: 'Подготовка на «5»',
+          categories: ['students', 'exams'],
+          text: '«Благодаря очень понятному и подробному объяснению на уроках стало намного легче решать варианты, и на сам экзамен шла с уверенностью в хорошей оценке. Не ожидала, что успею за такой короткий срок подготовиться на пятерку.»'
+        },
+        {
+          id: 7,
+          name: 'Александра Логинова',
+          role: 'Мама Арины',
+          initial: 'А',
+          tag: '4 за четверть',
+          categories: ['parents', 'exams'],
+          text: '«Спасибо Вам за помощь, за то, что взяли Арину под свое крыло! Благодаря общим усилиям у нас прекрасный результат! Я как родитель очень довольна и наконец-то спокойна!»'
+        },
+        {
+          id: 8,
+          name: 'Лёша Дядькин',
+          role: 'Ученик (подготовка к экзаменам)',
+          initial: 'Л',
+          tag: 'Оценка 4 (почти 5)',
+          categories: ['students', 'exams'],
+          text: '«Только что выставили оценки, у Лёши 4! 2 балла всего не хватило до 5. Спасибо Вам еще раз огромное за проделанную работу!»'
+        },
+        {
+          id: 9,
+          name: 'Оксана',
+          role: 'Мама Никиты',
+          initial: 'О',
+          tag: 'Короткий срок',
+          categories: ['parents', 'exams'],
+          text: '«Никита сдал математику на 4. И все это благодаря вам, спасибо вам огромное за вашу работу, профессионализм, умение донести материал. За такое короткое время, такой результат.»'
+        },
+        {
+          id: 10,
+          name: 'Аня',
+          role: 'Ученица (24 балла, отличница)',
+          initial: 'А',
+          tag: '24 балла · Круглые 5',
+          categories: ['students', 'exams'],
+          text: '«Сегодня пришли результаты экзамена по математике, у меня 24 балла!! Я очень благодарна вам за то, что вы подготовили меня для такого результата. Моя успеваемость заметно изменилась, ведь когда я начала заниматься с вами, то в четвертях по математике выходили 4, а я все время была отличницей. С того момента, когда я начала с вами заниматься, то моя успеваемость заметно повысилась, в четвертях выходили круглые 5!! На уроках я стала более уверенной, отвечала сама и хотела выходить к доске, а раньше на математике у меня тряслись руки, когда я выходила к доске или отвечала...»'
+        }
+      ];
+
+      const reviewsGrid = document.getElementById('reviews-grid');
+      const ssModal = document.getElementById('ss-modal');
+      const ssTitle = document.getElementById('ss-title');
+      const ssSub = document.getElementById('ss-sub');
+      const ssBody = document.getElementById('ss-body');
+
+      async function openReviewScreenshot(review) {
+        ssTitle.textContent = `${review.name} — ${review.tag}`;
+        ssSub.textContent = review.role;
+        ssBody.innerHTML = '<div style="text-align:center;padding:24px;color:#64748b;font-size:13px;">Загрузка скриншота...</div>';
+        ssModal.classList.add('open');
+
+        let foundSrc = await probeLocalImage('review' + review.id);
+        if (!foundSrc) {
+          foundSrc = await probeLocalImage('otzyv' + review.id);
+        }
+
+        if (foundSrc) {
+          ssBody.innerHTML = `<img class="ss-real-img" src="${foundSrc}" alt="Скриншот отзыва — ${review.name}" />`;
+        } else {
+          ssBody.innerHTML = `
+            <div class="ss-chat-bubble">
+              <div class="ss-chat-sender">${review.name} · ${review.role}</div>
+              <div class="ss-chat-text">${review.text}</div>
+              <div class="ss-chat-meta">
+                <span>Оригинал сообщения в мессенджере</span>
+                <span>✓✓</span>
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      function renderReviews(filter) {
+        const list = filter === 'all'
+          ? REVIEWS
+          : REVIEWS.filter((item) => item.categories.includes(filter));
+
+        reviewsGrid.innerHTML = '';
+        list.forEach((review) => {
+          const card = document.createElement('article');
+          card.className = 'review-card';
+          card.innerHTML = `
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                <span class="review-tag">${review.tag}</span>
+              </div>
+              <p class="review-quote">${review.text}</p>
+            </div>
+            <div class="review-footer">
+              <div class="review-author">
+                <span class="review-avatar">${review.initial}</span>
+                <div>
+                  <div class="review-name">${review.name}</div>
+                  <div class="review-role">${review.role}</div>
+                </div>
+              </div>
+              <button type="button" class="review-ss-btn">Скриншот</button>
+            </div>
+          `;
+          card.querySelector('.review-ss-btn').addEventListener('click', () => openReviewScreenshot(review));
+          reviewsGrid.appendChild(card);
+        });
+      }
+
+      /* 6. Система Cookie (определяем до вызова фильтров отзывов) */
+      const COOKIE_CONSENT_KEY = 'maximum_cookie_consent';
+      const REVIEW_FILTER_KEY = 'maximum_review_filter';
+
+      const cookieBanner = document.getElementById('cookie-banner');
+      const cookieSettingsModal = document.getElementById('cookie-settings-modal');
+      const cookiePolicyModal = document.getElementById('cookie-policy-modal');
+      const toggleFunctional = document.getElementById('toggle-functional');
+      const toggleAnalytics = document.getElementById('toggle-analytics');
+      const cookieToast = document.getElementById('cookie-toast');
+      const cookieToastText = document.getElementById('cookie-toast-text');
+      let toastTimer = null;
+
+      function setBrowserCookie(name, value, maxAgeSeconds) {
+        try {
+          document.cookie = `${name}=${encodeURIComponent(value)}; path=/; max-age=${maxAgeSeconds}; SameSite=Lax`;
+        } catch (err) {}
+      }
+
+      function getBrowserCookie(name) {
+        try {
+          const prefix = name + '=';
+          const parts = document.cookie.split(';');
+          for (let i = 0; i < parts.length; i++) {
+            const c = parts[i].trim();
+            if (c.indexOf(prefix) === 0) {
+              return decodeURIComponent(c.substring(prefix.length));
+            }
+          }
+        } catch (err) {}
+        return null;
+      }
+
+      function deleteBrowserCookie(name) {
+        try {
+          document.cookie = `${name}=; path=/; max-age=0; SameSite=Lax`;
+        } catch (err) {}
+      }
+
+      function loadCookiePrefs() {
+        let raw = getBrowserCookie(COOKIE_CONSENT_KEY);
+        if (!raw) {
+          try { raw = localStorage.getItem(COOKIE_CONSENT_KEY); } catch (err) {}
+        }
+        if (!raw) return null;
+        try {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') return parsed;
+        } catch (err) {}
+        return null;
+      }
+
+      function showToast(message) {
+        cookieToastText.textContent = message || 'Настройки cookie сохранены';
+        cookieToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          cookieToast.classList.remove('show');
+        }, 2800);
+      }
+
+      function saveReviewFilterPreference(filter) {
+        const prefs = loadCookiePrefs();
+        if (prefs && prefs.functional) {
+          setBrowserCookie(REVIEW_FILTER_KEY, filter, 31536000);
+          try { localStorage.setItem(REVIEW_FILTER_KEY, filter); } catch (err) {}
+        }
+      }
+
+      function clearReviewFilterPreference() {
+        deleteBrowserCookie(REVIEW_FILTER_KEY);
+        try { localStorage.removeItem(REVIEW_FILTER_KEY); } catch (err) {}
+      }
+
+      function restoreReviewFilterIfAllowed(prefs) {
+        if (!prefs || !prefs.functional) return;
+        let savedFilter = getBrowserCookie(REVIEW_FILTER_KEY);
+        if (!savedFilter) {
+          try { savedFilter = localStorage.getItem(REVIEW_FILTER_KEY); } catch (err) {}
+        }
+        if (!savedFilter) return;
+        const targetBtn = document.querySelector(`#review-filters .filter-pill[data-filter="${savedFilter}"]`);
+        if (targetBtn) {
+          document.querySelectorAll('#review-filters .filter-pill').forEach((b) => b.classList.remove('active'));
+          targetBtn.classList.add('active');
+          renderReviews(savedFilter);
+        }
+      }
+
+      function saveCookiePrefs(prefs) {
+        const payload = {
+          necessary: true,
+          functional: Boolean(prefs.functional),
+          analytics: Boolean(prefs.analytics),
+          updatedAt: new Date().toISOString()
+        };
+        const serialized = JSON.stringify(payload);
+        setBrowserCookie(COOKIE_CONSENT_KEY, serialized, 31536000);
+        try { localStorage.setItem(COOKIE_CONSENT_KEY, serialized); } catch (err) {}
+
+        if (payload.functional) {
+          const activeFilterBtn = document.querySelector('#review-filters .filter-pill.active');
+          if (activeFilterBtn) {
+            saveReviewFilterPreference(activeFilterBtn.dataset.filter);
+          }
+        } else {
+          clearReviewFilterPreference();
+        }
+
+        cookieBanner.classList.remove('show');
+        cookieSettingsModal.classList.remove('open');
+        showToast('Настройки cookie сохранены');
+      }
+
+      function openCookieSettingsModal() {
+        const current = loadCookiePrefs();
+        toggleFunctional.checked = current ? Boolean(current.functional) : true;
+        toggleAnalytics.checked = current ? Boolean(current.analytics) : false;
+        cookieSettingsModal.classList.add('open');
+      }
+
+      // Первичный рендер отзывов и обработка фильтров
+      renderReviews('all');
+
+      document.querySelectorAll('#review-filters .filter-pill').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          document.querySelectorAll('#review-filters .filter-pill').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderReviews(filter);
+          saveReviewFilterPreference(filter);
+        });
+      });
+
+      document.getElementById('ss-close').addEventListener('click', () => ssModal.classList.remove('open'));
+      ssModal.addEventListener('click', (e) => { if (e.target === ssModal) ssModal.classList.remove('open'); });
+
+      /* 7. Автоподстановка выбранной программы и тарифа в форму записи */
+      const selectFormat = document.getElementById('select-format');
+      const selectProgram = document.getElementById('select-program');
+      const bookingSection = document.getElementById('booking');
+
+      document.querySelectorAll('.choose-program-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectProgram.value = btn.dataset.program || '';
+          bookingSection.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => document.getElementById('input-name').focus(), 450);
+        });
+      });
+
+      document.querySelectorAll('.choose-format-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectFormat.value = btn.dataset.format || '';
+          bookingSection.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => document.getElementById('input-name').focus(), 450);
+        });
+      });
+
+      /* 8. Форма записи: генерация сообщения в Telegram и копирование */
+      const bookingForm = document.getElementById('booking-form');
+      const formResult = document.getElementById('form-result');
+      const formResultText = document.getElementById('form-result-text');
+      const formResultActions = document.getElementById('form-result-actions');
+      const tgDirectLink = document.getElementById('tg-direct-link');
+      const copyMsgBtn = document.getElementById('copy-msg-btn');
+      let lastGeneratedMessage = '';
+
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('input-name').value.trim();
+        const contact = document.getElementById('input-contact').value.trim();
+        const format = selectFormat.value;
+        const program = selectProgram.value;
+
+        if (!name || !contact || !format || !program) {
+          formResult.style.background = 'rgba(239, 68, 68, 0.14)';
+          formResult.style.borderColor = 'rgba(248, 113, 113, 0.4)';
+          formResultText.textContent = 'Пожалуйста, заполните все обязательные поля формы.';
+          formResultActions.style.display = 'none';
+          formResult.classList.add('show');
+          return;
+        }
+
+        lastGeneratedMessage = `Здравствуйте, Кристина Юрьевна! Меня зовут ${name}. Контакт: ${contact}. Интересует формат: ${format}, направление: ${program}.`;
+        const tgUrl = `https://t.me/youkristin?text=${encodeURIComponent(lastGeneratedMessage)}`;
+
+        tgDirectLink.href = tgUrl;
+        formResult.style.background = 'rgba(16, 185, 129, 0.12)';
+        formResult.style.borderColor = 'rgba(52, 211, 153, 0.35)';
+        formResultText.textContent = 'Заявка сформирована! Нажмите «Открыть Telegram», чтобы сразу отправить готовое сообщение Кристине Юрьевне.';
+        formResultActions.style.display = 'flex';
+        formResult.classList.add('show');
+      });
+
+      copyMsgBtn.addEventListener('click', () => {
+        if (!lastGeneratedMessage) return;
+        const textarea = document.createElement('textarea');
+        textarea.value = lastGeneratedMessage;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast('Текст заявки скопирован');
+        } catch (err) {
+          showToast('Не удалось скопировать текст');
+        }
+        document.body.removeChild(textarea);
+      });
+
+      /* 9. Модальные окна (Политика конфиденциальности, Cookie) + Escape / стрелки */
+      const privacyModal = document.getElementById('privacy-modal');
+      document.querySelectorAll('.open-privacy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => privacyModal.classList.add('open'));
+      });
+      document.getElementById('privacy-close').addEventListener('click', () => privacyModal.classList.remove('open'));
+      privacyModal.addEventListener('click', (e) => { if (e.target === privacyModal) privacyModal.classList.remove('open'); });
+
+      document.getElementById('cookie-accept-all').addEventListener('click', () => {
+        saveCookiePrefs({ functional: true, analytics: true });
+      });
+
+      document.getElementById('cookie-only-essential').addEventListener('click', () => {
+        saveCookiePrefs({ functional: false, analytics: false });
+      });
+
+      document.getElementById('cookie-open-settings').addEventListener('click', openCookieSettingsModal);
+
+      document.getElementById('cookie-save-prefs').addEventListener('click', () => {
+        saveCookiePrefs({
+          functional: toggleFunctional.checked,
+          analytics: toggleAnalytics.checked
+        });
+      });
+
+      document.getElementById('cookie-modal-accept-all').addEventListener('click', () => {
+        saveCookiePrefs({ functional: true, analytics: true });
+      });
+
+      document.getElementById('cookie-settings-close').addEventListener('click', () => {
+        cookieSettingsModal.classList.remove('open');
+      });
+      cookieSettingsModal.addEventListener('click', (e) => {
+        if (e.target === cookieSettingsModal) cookieSettingsModal.classList.remove('open');
+      });
+
+      document.querySelectorAll('.open-cookie-settings-btn').forEach((btn) => {
+        btn.addEventListener('click', openCookieSettingsModal);
+      });
+
+      document.querySelectorAll('.open-cookie-policy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => cookiePolicyModal.classList.add('open'));
+      });
+
+      document.getElementById('cookie-policy-close').addEventListener('click', () => {
+        cookiePolicyModal.classList.remove('open');
+      });
+      cookiePolicyModal.addEventListener('click', (e) => {
+        if (e.target === cookiePolicyModal) cookiePolicyModal.classList.remove('open');
+      });
+
+      /* Проверка согласия при загрузке */
+      const initialCookiePrefs = loadCookiePrefs();
+      if (!initialCookiePrefs) {
+        setTimeout(() => {
+          cookieBanner.classList.add('show');
+        }, 500);
+      } else {
+        restoreReviewFilterIfAllowed(initialCookiePrefs);
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          lbModal.classList.remove('open');
+          ssModal.classList.remove('open');
+          privacyModal.classList.remove('open');
+          cookieSettingsModal.classList.remove('open');
+          cookiePolicyModal.classList.remove('open');
+        }
+        if (lbModal.classList.contains('open')) {
+          if (e.key === 'ArrowLeft') { currentLb--; renderLightbox(); }
+          if (e.key === 'ArrowRight') { currentLb++; renderLightbox(); }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
